@@ -1,0 +1,123 @@
+[build]
+  base = "frontend"
+  publish = "frontend"
+
+[[redirects]]
+  from = "/"
+  to = "/html/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/index"
+  to = "/html/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/index.html"
+  to = "/html/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/bikes"
+  to = "/html/bikes.html"
+  status = 200
+
+[[redirects]]
+  from = "/bikes.html"
+  to = "/html/bikes.html"
+  status = 200
+
+[[redirects]]
+  from = "/bike"
+  to = "/html/bike.html"
+  status = 200
+
+[[redirects]]
+  from = "/bike.html"
+  to = "/html/bike.html"
+  status = 200
+
+[[redirects]]
+  from = "/sell-bike"
+  to = "/html/sell-bike.html"
+  status = 200
+
+[[redirects]]
+  from = "/sell-bike.html"
+  to = "/html/sell-bike.html"
+  status = 200
+
+[[redirects]]
+  from = "/finance"
+  to = "/html/finance.html"
+  status = 200
+
+[[redirects]]
+  from = "/finance.html"
+  to = "/html/finance.html"
+  status = 200
+
+[[redirects]]
+  from = "/branches"
+  to = "/html/branches.html"
+  status = 200
+
+[[redirects]]
+  from = "/branches.html"
+  to = "/html/branches.html"
+  status = 200
+
+[[redirects]]
+  from = "/about"
+  to = "/html/about.html"
+  status = 200
+
+[[redirects]]
+  from = "/about.html"
+  to = "/html/about.html"
+  status = 200
+
+[[redirects]]
+  from = "/contact"
+  to = "/html/contact.html"
+  status = 200
+
+[[redirects]]
+  from = "/contact.html"
+  to = "/html/contact.html"
+  status = 200
+
+[[redirects]]
+  from = "/privacy"
+  to = "/html/privacy.html"
+  status = 200
+
+[[redirects]]
+  from = "/privacy.html"
+  to = "/html/privacy.html"
+  status = 200
+
+[[redirects]]
+  from = "/terms"
+  to = "/html/terms.html"
+  status = 200
+
+[[redirects]]
+  from = "/terms.html"
+  to = "/html/terms.html"
+  status = 200
+
+[[redirects]]
+  from = "/404"
+  to = "/html/404.html"
+  status = 404
+
+[[redirects]]
+  from = "/404.html"
+  to = "/html/404.html"
+  status = 404
+
+[[redirects]]
+  from = "/*"
+  to = "/html/404.html"
+  status = 404
